@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 4\\\u0627\u0644\u062A\u0627\u0633\u0643\\App List\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DA339A61-5B45-4FA3-A31F-DA6A1A27DA76}|App List\\App List.csproj|g:\\eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 4\\\u0627\u0644\u062A\u0627\u0633\u0643\\app list\\app list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DA339A61-5B45-4FA3-A31F-DA6A1A27DA76}|App List\\App List.csproj|solutionrelative:app list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DF656BEC-443A-1D7C-3B8B-7E58C1299233}|App List\\App List.csproj|g:\\eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 4\\\u0627\u0644\u062A\u0627\u0633\u0643\\app list\\app list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF656BEC-443A-1D7C-3B8B-7E58C1299233}|App List\\App List.csproj|solutionrelative:app list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "App List\\Program.cs",
               "ToolTip": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 4\\\u0627\u0644\u062A\u0627\u0633\u0643\\App List\\App List\\Program.cs",
               "RelativeToolTip": "App List\\Program.cs",
-              "ViewState": "AgIAAFIBAAAAAAAAAAAAAG8BAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAHUBAAAAAAAAAAAAAJEBAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-12T07:43:13.156Z",
               "EditorCaption": ""

@@ -393,6 +393,13 @@ do
                     }
 
                     Console.WriteLine($"Successfully added {count} random numbers to the list.");
+                    Console.Write("[");
+                    for (int i = 0; i < appList.Count; i++)
+                    {
+                        Console.Write($"{appList[i]} ");
+                    }
+                    Console.Write("]");
+                    Console.WriteLine("\n");
                 }
                 else
                 {

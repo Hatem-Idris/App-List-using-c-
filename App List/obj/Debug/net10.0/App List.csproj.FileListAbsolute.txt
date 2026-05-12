@@ -12,3 +12,4 @@ G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\ses
 G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 4\التاسك\App List\App List\obj\Debug\net10.0\App List.pdb
 G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 4\التاسك\App List\App List\obj\Debug\net10.0\App List.genruntimeconfig.cache
 G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 4\التاسك\App List\App List\obj\Debug\net10.0\ref\App List.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 4\التاسك\App List\App List\obj\Debug\net10.0\App List.sourcelink.json
